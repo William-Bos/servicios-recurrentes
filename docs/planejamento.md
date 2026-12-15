@@ -14,3 +14,5 @@ Vaga Workana (12/12/2026, em espanhol): "Desarrollo de plataforma software para 
 
 ## Histórico
 - 12/12/2026: v1 da demo (painel, sucursais, fornecedores, contratos, aprovações, ordens, faturas, relatórios, API/integrações, configuração, 4 perfis).
+
+- 15/12/2026: README virou vitrine para clientes; a parte técnica (comandos, variáveis, estrutura, deploy) foi para `docs/TECNICO.md`.
